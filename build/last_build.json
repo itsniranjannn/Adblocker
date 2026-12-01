@@ -2,14 +2,14 @@
   "raw": {
     "seed": 26770,
     "extra": 3,
-    "peter-lowe": 3567,
-    "easylist": 46464,
-    "easyprivacy": 47390
+    "peter-lowe": 3573,
+    "easylist": 48216,
+    "easyprivacy": 47496
   },
-  "domains": 102484,
-  "rules": 46,
-  "bytes": 2248871,
-  "built": "2026-11-18",
+  "domains": 105118,
+  "rules": 48,
+  "bytes": 2303146,
+  "built": "2026-12-01",
   "sources": [
     "peter-lowe",
     "easylist",
